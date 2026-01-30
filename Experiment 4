@@ -1,0 +1,36 @@
+EXPERIMENT – 4.1
+AIM
+Write a program to demonstrate list and tuple in Python.
+
+
+PROGRAM
+my_list = [10, 20, 30, 40]
+my_tuple = (10, 20, 30, 40)
+print("List elements:")
+for item in my_list:
+    print(item)
+print("Tuple elements:")
+for item in my_tuple:
+    print(item)
+
+
+
+EXPERIMENT – 4.2
+AIM
+Write:
+1.	A program using a for loop to loop over a sequence
+2.	A program using a while loop that prints a countdown to zero
+
+
+PROGRAM (For Loop)
+sequence = [1, 2, 3, 4, 5]
+for i in sequence:
+    print(i)
+
+PROGRAM (While Loop)
+num = int(input("Enter a number: "))
+while num >= 0:
+    print(num)
+    num -= 1
+
+
